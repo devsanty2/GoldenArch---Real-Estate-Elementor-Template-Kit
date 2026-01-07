@@ -1,0 +1,100 @@
+{
+    "version": "0.4",
+    "title": "Global Kit Styles",
+    "type": "section",
+    "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": [
+            "These are the global theme styles configured through the Elementor Theme Styles area."
+        ],
+        "wp_page_template": "default"
+    },
+    "content": [],
+    "page_settings": {
+        "body_color": "#282828",
+        "body_typography_typography": "custom",
+        "body_typography_font_family": "Poppins",
+        "body_typography_font_weight": "200",
+        "paragraph_spacing": {
+            "unit": "px",
+            "size": "0",
+            "sizes": []
+        },
+        "link_normal_color": "#E28C1F",
+        "button_typography_typography": "custom",
+        "button_typography_font_family": "Poppins",
+        "button_text_color": "#FFFFFF",
+        "button_background_color": "#E28C1F",
+        "button_hover_text_color": "#FFFFFF",
+        "button_hover_background_color": "#282828",
+        "body_background_background": "classic",
+        "body_background_color": "#FFFFFF",
+        "link_normal_typography_typography": "custom",
+        "h1_color": "#E28C1F",
+        "h1_typography_typography": "custom",
+        "h1_typography_font_family": "Poppins",
+        "h2_color": "#E28C1F",
+        "h2_typography_typography": "custom",
+        "h2_typography_font_family": "Poppins",
+        "h3_color": "#000000",
+        "h3_typography_typography": "custom",
+        "h3_typography_font_family": "Poppins",
+        "h4_color": "#000000",
+        "h4_typography_typography": "custom",
+        "h4_typography_font_family": "Poppins",
+        "h5_color": "#E28C1F",
+        "h5_typography_typography": "custom",
+        "h5_typography_font_family": "Poppins",
+        "h6_color": "#000000",
+        "h6_typography_typography": "custom",
+        "h6_typography_font_family": "Poppins",
+        "button_border_radius": {
+            "unit": "px",
+            "top": "5",
+            "right": "5",
+            "bottom": "5",
+            "left": "5",
+            "isLinked": true
+        },
+        "form_label_color": "#E28C1F",
+        "form_field_typography_typography": "custom",
+        "form_field_typography_font_family": "Poppins",
+        "body_typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+        },
+        "link_normal_typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+        },
+        "h1_typography_font_size": {
+            "unit": "px",
+            "size": 32.43999999999999772626324556767940521240234375,
+            "sizes": []
+        },
+        "h2_typography_font_size": {
+            "unit": "px",
+            "size": 28.8299999999999982946974341757595539093017578125,
+            "sizes": []
+        },
+        "h4_typography_font_size": {
+            "unit": "px",
+            "size": 22.780000000000001136868377216160297393798828125,
+            "sizes": []
+        },
+        "h5_typography_font_size": {
+            "unit": "px",
+            "size": 20.25,
+            "sizes": []
+        },
+        "h6_typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+        }
+    }
+}
